@@ -1,0 +1,44 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Demo / generated output ---
+out/
+
+# --- KiCad ---
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_prl
+_autosave-*
+fp-info-cache
+*.lck
+*.net
+
+# --- CAD (FreeCAD / Fusion / STEP exports) ---
+*.FCStd1
+*.FCBak
+*.fcstd.lock
+*~
+*.stl.bak
+*.step-bak
+
+# --- Slicer / machine output ---
+*.gcode
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
